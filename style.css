@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1d1c1c; /* Колір як на макеті */
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.logo {
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+.logo h1 {
+    font-size: 100px;
+    margin: 0;
+    line-height: 0.8;
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    letter-spacing: 15px;
+    text-transform: uppercase;
+}
+
+.logo p {
+    margin-top: 15px;
+    font-size: 22px;
+    text-transform: capitalize;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 2px;
+    opacity: 0.9;
+}
+
+.firstmain {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.middle {
+    display: flex;
+    justify-content: space-between; /* Розставляє колонки по боках */
+    gap: 80px;
+}
+
+.menu-column {
+    flex: 1;
+}
+
+h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+    font-weight: 400;
+    color: #e0e0e0;
+}
+
+.menu-item {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.name {
+    padding-right: 10px;
+    white-space: nowrap;
+}
+
+.price {
+    padding-left: 10px;
+}
+
+.menu-item::after {
+    content: "";
+    flex: 1;
+    border-bottom: 2px dotted rgba(255, 255, 255, 0.3);
+    order: 0;
+    position: relative;
+    top: -5px;
+}
+
+.name { order: -1; }
+.price { order: 1; }
+
+.end {
+    margin-top: 50px;
+    width: 100%;
+    text-align: center;
+}
+
+.end-container {
+    position: relative;
+    display: inline-block; 
+    width: 100%;
+}
+
+.end-container img {
+    width: 100%;
+    display: block; 
+}
+
+.end-info {
+    position: absolute;
+    bottom: 40%; 
+    width: 100%;
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.available {
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    letter-spacing: 5px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.contacts {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
