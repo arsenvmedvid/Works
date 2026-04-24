@@ -1,0 +1,64 @@
+.black-box {
+  border: 2px solid black;
+  width: 100%;
+  max-width: 550px;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  box-sizing: border-box;
+}
+
+.top-row {
+  display: flex;
+  gap: 10px;
+  align-items: center; 
+}
+
+.pink-box {
+  border: 3px solid pink;
+  width: 80px;
+  height: 80px;
+}
+
+.green-box {
+  border: 2px solid green;
+  padding: 8px;
+}
+
+.bottom-row {
+  display: flex;
+  gap: 8px;
+}
+
+.blue-box {
+  border: 1px solid blue;
+  padding: 5px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.orange-box {
+  border: 2px solid orange;
+  min-height: 25px; 
+  padding: 4px;
+}
+
+.flex-row {
+  display: flex;
+  gap: 5px;
+}
+
+.red-box {
+  border: 1px solid red;
+  flex: 1;
+  height: 30px;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
