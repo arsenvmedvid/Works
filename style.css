@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(59, 59, 59);
+}
+.h1{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(133, 23, 23);
+    color: rgb(0, 0, 0);
+}
+.dexter1{
+    clip-path: polygon(63% 8%, 91% 62%, 5% 62%, 5% 8%);
+    width: 350px; 
+    height: 350px;
+    object-fit: cover;
+}
+.doakes{
+    clip-path: polygon(5% 0%, 95% 0%, 100% 5%, 100% 80%, 95% 85%, 85% 85%, 85% 100%, 70% 85%, 5% 85%, 0% 80%, 0% 5%);
+    width: 350px; 
+    height: 350px;
+    object-fit: cover;
+}
+.dexter2{
+    clip-path: polygon(50% 0%, 90% 50%, 50% 100%, 10% 50%);
+    width: 350px; 
+    height: 350px;
+    object-fit: cover;
+}
+.dexter3{
+    clip-path: polygon(50% 1.88%, 61.8% 38.2%, 100% 38.2%, 69.1% 60.66%, 80.9% 96.98%, 50% 74.53%, 19.1% 96.98%, 30.9% 60.66%, 0% 38.2%, 38.2% 38.2%);
+    width: 350px; 
+    height: 350px;
+    object-fit: cover;
+}
+.imgs{
+    margin-top: 40px;
+
+}
