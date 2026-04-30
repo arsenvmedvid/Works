@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pr-9</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Мої завдання</h1>
+        
+        <form id="taskForm">
+            <div class="input-group">
+                <input type="text" id="taskTitle" placeholder="Назва завдання..." required>
+                <select id="taskCategory">
+                    <option value="Навчання">Навчання</option>
+                    <option value="Особисте">Особисте</option>
+                    <option value="Робота">Робота</option>
+                </select>
+            </div>
+            <button type="submit" class="add-btn">Додати завдання</button>
+        </form>
+
+        <div id="tasksContainer"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
