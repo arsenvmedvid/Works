@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 2-5: JavaScript Логіка</title>
+</head>
+<body>
+
+    <div class="info-card">
+        <h2>Завдання 2, 3, 4 та 5</h2>
+        <p>Результати роботи функцій виведені у <b>консоль розробника</b>.</p>
+        <p>Щоб відкрити її, натисніть <code>F12</code> або <code>Ctrl + Shift + J</code>.</p>
+    </div>
+
+    <script>
+        console.log("%c--- ЗАВДАННЯ 2  ---", "color: blue; font-weight: bold;");
+        function showUserInfo(name, age, city, country) {
+            console.log(`Користувач: ${name}, Вік: ${age}, Місто: ${city}, Країна: ${country}`);
+        }
+        showUserInfo("Андрій", 21, "Київ", "Україна");
+
+
+        console.log("%c--- ЗАВДАННЯ 3 (Сума цифр) ---", "color: blue; font-weight: bold;");
+        let number = 5674;
+        function sumDigits(num) {
+            let digits = num.toString().split('');
+            let sum = 0;
+            for(let digit of digits) {
+                sum += Number(digit);
+            }
+            return sum;
+        }
+        console.log(`Сума цифр числа ${number}:`, sumDigits(number));
+
+
+        console.log("%c--- ЗАВДАННЯ 4 (Масив) ---", "color: blue; font-weight: bold;");
+        const arr = [1, 2, 3, 4, 5, 6];
+        let totalSum = 0;
+        for (let i = 0; i < arr.length; i++) {
+            totalSum += arr[i];
+        }
+        console.log("Масив:", arr);
+        console.log("Сума всіх значень:", totalSum);
+
+
+        console.log("%c--- ЗАВДАННЯ 5 (Новий стиль) ---", "color: blue; font-weight: bold;");
+        const getLength = (array) => array.length;
+        
+        const myNumbers = [10, 20, 30, 40, 50];
+        console.log("Масив для тесту:", myNumbers);
+        console.log("Довжина масиву (через =>):", getLength(myNumbers));
+    </script>
+
+</body>
+</html>

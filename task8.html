@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        #text { transition: all 0.5s 
+                ease; opacity: 1;
+            }
+        .hide { opacity: 0; 
+            transform: translateY(-20px) 
+            scale(0.5); 
+            filter: blur(5px); 
+            }
+    </style>
+</head>
+<body>
+    <button id="btn">Показати/Сховати</button>
+    <p id="text">Я текст</p>
+    <p>Інший текст</p>
+    <script>
+        document.getElementById('btn').onclick = () => {
+            document.getElementById('text').classList.toggle('hide');
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Завдання 1</title></head>
+<body>
+    <h2>Завдання 1: Вгадай число</h2>
+    <button onclick="startGame()">Грати</button>
+    <script>
+        function startGame() {
+            let target = Math.floor(Math.random() * 10) + 1;
+            let guess = null;
+            let attempts = 0;
+            while (guess !== target) {
+                guess = parseInt(prompt("Вгадай число (1-10):"));
+                attempts++;
+                if (guess < target) alert("Більше");
+                else if (guess > target) alert("Менше");
+                else alert(`Вгадано за ${attempts} спроб!`);
+            }
+        }
+    </script>
+</body>
+</html>
